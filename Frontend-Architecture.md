@@ -1,5 +1,3 @@
-# Frontend Architecture
-
 ```yml
 ├── .github/
 │   └── ISSUE_TEMPLATE/
