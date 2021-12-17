@@ -31,3 +31,8 @@
 ## Project One Sheet
 
 You can access our [project one sheet here]().
+
+
+## Key Resources
+
+To take a look at some of our key resources, such as our Figma or Google Drive, visit our [Resources wiki](https://github.com/hackforla/CivicTechJobs/wiki/Resources).
