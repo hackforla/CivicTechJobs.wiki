@@ -27,7 +27,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Web Developer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/UI-UX-Designer)
+[UI/UX Designer](https://github.com/hackforla/CivicTechJobs/wiki/UI-UX-Designer)
 
 [Data Scientist](https://github.com/hackforla/[INSERT-REPO-NAME]/wiki/Data-Scientist)
 
