@@ -9,7 +9,7 @@
 1. Communicate with PM your interest in being assigned a task.
 
 1. Ask your lead to invite you to the [Civic Tech Jobs figma workspace](https://www.figma.com/files/team/1040075117587297658/Civic-Tech-Jobs?fuid=775836858007206739)
-   - Leads should send invite to team members AFTER they have put their information into the team roster.
+   - Leads should send invite to team members AFTER they have been added to the Google Drive and put their information into the team roster.
 
 ## Additional Reading
 
