@@ -39,7 +39,7 @@ You can access our [project one sheet here]().
 ## Key Resources
 
 To take a look at some of our key resources:
-[Civictechjobs Google Drive](https://drive.google.com/drive/folders/1hXxvpC8W5Uuzjqo4CxnjDpAMI7sbVnq8?usp=sharing)
-[Civictechjobs Figma File](https://www.figma.com/file/G5bOqhud6azbxyR9El9Ygp/Civic-Tech-Jobs?node-id=0%3A1)
+* [Civictechjobs Google Drive](https://drive.google.com/drive/folders/1hXxvpC8W5Uuzjqo4CxnjDpAMI7sbVnq8?usp=sharing)
+* [Civictechjobs Figma File](https://www.figma.com/file/G5bOqhud6azbxyR9El9Ygp/Civic-Tech-Jobs?node-id=0%3A1)
 
  
