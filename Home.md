@@ -1,31 +1,34 @@
 **_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
 
-# Welcome to the [REPLACE WITH YOUR WIKI NAME] Wiki!
+# Welcome to the Civictechjobs.org Wiki!
 
 ## Project Definition
 
-[ADD DEFINITION]
+CivicTechJobs will be a website to find open volunteer positions for projects at hackforla.
 
 ## Introduction To The Project
 
-### What is [REPLACE WITH YOUR WIKI NAME]?
+### What is Civictechjobs.org?
 
-[ADD SHORT DESCRIPTION]
+CivicTechJobs will be a platform to help prospective volunteers find interdisciplinary projects that will be useful for their career development while contributing to positive civic impact, and also a CMS (Content Mgmt System) for Hack for LA projects to be able to list their open roles.
 
 ### Why do it? 
-[ADD SHORT WHY]
+To match the right volunteers with the right projects at hackforla.
  
 ### Hasn't it been done already?
-[ADD SHORT ...]
+Yes, through CoP github pages. However, the process is cumbersome and involves multiple steps to match the candidate with the right role.
   
 
 ### So how is this different?
-[ADD SHORT ...]
+
+We would like to streamline the process so that Product Managers can post the open oppotunities within their team efficiently, but most importantly a volunteer is able to find the right match with a project based on their skills, and aspirations. 
 
 ## Guiding Objectives
 
 ### What are our guiding objectives?
-[ADD SHORT ...]
+1. Provide product managers ability to post, edit, or close open positions on an easy to use instinctive website (CMS)
+2. Assist potential volunteers to self-filter for roles that matches their availability
+3. Provide potential volunteers list of open roles with different projects that matches their skills, and interest. 
 
 
 ## Project One Sheet
@@ -35,4 +38,8 @@ You can access our [project one sheet here]().
 
 ## Key Resources
 
-To take a look at some of our key resources, such as our Figma or Google Drive, visit our [Resources wiki](https://github.com/hackforla/CivicTechJobs/wiki/Resources).
+To take a look at some of our key resources:
+[Civictechjobs Google Drive](https://drive.google.com/drive/folders/1hXxvpC8W5Uuzjqo4CxnjDpAMI7sbVnq8?usp=sharing)
+[Civictechjobs Figma File](https://www.figma.com/file/G5bOqhud6azbxyR9El9Ygp/Civic-Tech-Jobs?node-id=0%3A1)
+
+ 
