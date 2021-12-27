@@ -1,4 +1,4 @@
-**_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
+
 
 # Welcome to the Civictechjobs.org Wiki!
 
