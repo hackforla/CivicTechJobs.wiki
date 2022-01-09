@@ -2,7 +2,8 @@
 
 How Hack for LA evolved from in person onboarding to remote, and the iterative approach that we have taken to arrive at the need for a dedicated interface to list volunteer opportunities.
 
-## Pre-Covid times, Hack for LA practiced in person recruiting on onboarding nights. It had its own benefits, like each volunteer felt valued and had agency
+## Pre-Covid times
+Hack for LA practiced in person recruiting on onboarding nights. It had its own benefits, like each volunteer felt valued and had agency
 
 ## 2020-mid 2021 
 The team later moved on to a new process where the open roles on each team were posted on the Hack For LA website. This led to:
