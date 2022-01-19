@@ -1,4 +1,4 @@
-**_DRAFT NOT YET FILLED OUT_**
+
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
 | Sharad Gaurav | Product Manager |
