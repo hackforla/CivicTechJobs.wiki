@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the Civic Tech Jobs team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
@@ -10,12 +10,12 @@ Welcome to the [INSERT PROJECT NAME HERE] team! This guide will help get you up 
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://github.com/hackforla/CivicTechJobs//wiki) if you haven't already read it.  
-1. Join the Civic Tech Jobs (https://hackforla.slack.com/archives/[INSERT-PROJECT-SLACK-ID]) Slack channel and introduce yourself.
-1. Slack our PM [INSERT PM NAME HERE](https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
-1. Accept your Google Drive invite to access the [shared folder](INSERT-GOOGLE-FOLDER-URL).
-1. Add yourself to the [Team Roster](INSERT-GOOGLE-SPREADSHEET-LINK) and inform PM after you have done so.
+1. Join the Civic Tech Jobs (https://hackforla.slack.com/archives/C02509WHFQQ) Slack channel and introduce yourself.
+1. Slack our PM's [Syed Danish Imran ](https://hackforla.slack.com/team/U020Z27JB1S) & [Sharad Guarav](https://hackforla.slack.com/team/U01RETBMLKS) with your Gmail address.
+1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/u/0/folders/0AMdnUkSXicNCUk9PVA).
+1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/11gd0TxEjA-bfzQQILkMDm0A01ZGmN7K7GW10yvaIwQQ/edit) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/hackforla/CivicTechJobs//wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at [INSERT MEETING TIMES].  You can find the link pinned in our slack channel.
+1. Attend our weekly meetings on Tuesdays at 5pm PST.  You can find the link pinned in our slack channel.
 
 
 ***
