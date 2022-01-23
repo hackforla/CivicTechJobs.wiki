@@ -1,6 +1,6 @@
 **_DRAFT NOT YET FILLED OUT_**
 
-1. Review existing copy on the [CivicTechJobs](https://INSERT-URL-HERE).
+1. Review existing copy on the [CivicTechJobs](https://Civictechjobs.org).
 
 1. Review the [Figma](https://www.figma.com/file/G5bOqhud6azbxyR9El9Ygp/Civic-Tech-Jobs?node-id=0%3A1) for pages that are not yet published.
 
