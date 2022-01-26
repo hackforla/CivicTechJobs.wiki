@@ -24,8 +24,9 @@ The macOS version of git involves downloading extra programs, such as Homebrew. 
 ## Running Docker
 
 1. Navigate to the root of our directory, `CivicTechJobs/`, in the terminal.
-2. In the terminal enter `docker compose up`.
-3. Visit http://localhost:8000/ and you should see the front page of our website.
+2. In the terminal enter `docker compose build` and wait for the build to finish.
+3. Then, enter `docker compose up` to run the local server.
+4. Visit http://localhost:8000/ and you should see the front page of our website!
 
 ## Frequently Asked Questions
 
