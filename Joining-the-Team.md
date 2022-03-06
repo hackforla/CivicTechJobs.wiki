@@ -25,19 +25,19 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/CivicTechJobs//wiki/Web-Developer)
+[Web Developer](Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/CivicTechJobs/wiki/UI-UX-Designer)
+[UI/UX Designer](UI-UX-Designer)
 
-[UI/UX Researcher](https://github.com/hackforla/CivicTechJobs/wiki/UI-UX-Researcher)
+[UI/UX Researcher](UI-UX-Researcher)
 
-[Data Scientist](https://github.com/hackforla/CivicTechJobs//wiki/Data-Scientist)
+[Data Scientist](Data-Scientist)
 
-[Content Writer](https://github.com/hackforla/CivicTechJobs//wiki/Content-Writer)
+[Content Writer](Content-Writer)
 
-[Product Manager/Owner](https://github.com/hackforla/CivicTechJobs//wiki/Product-Manager-and-Owner)
+[Product Manager/Owner](Product-Manager-and-Owner)
 
-[Other Volunteer](https://github.com/hackforla/CivicTechJobs//wiki/Other-Volunteer)
+[Other Volunteer](Other-Volunteer)
 
 ***
 
