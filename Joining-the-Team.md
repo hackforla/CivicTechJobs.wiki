@@ -29,6 +29,8 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI/UX Designer](https://github.com/hackforla/CivicTechJobs/wiki/UI-UX-Designer)
 
+[UI/UX Researcher](https://github.com/hackforla/CivicTechJobs/wiki/UI-UX-Researcher)
+
 [Data Scientist](https://github.com/hackforla/CivicTechJobs//wiki/Data-Scientist)
 
 [Content Writer](https://github.com/hackforla/CivicTechJobs//wiki/Content-Writer)
