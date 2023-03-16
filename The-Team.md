@@ -1,7 +1,6 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Sharad Gaurav | Product Manager |
 | Ava Li| Full Stack Developer |
 | Sarah Williams | Software Developer |
 | Sagun Threshta| Software Developer |
