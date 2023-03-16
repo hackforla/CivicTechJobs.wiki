@@ -1,6 +1,8 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
+| Salima Yacoubi Soussane | Product Manager |
+| Karen Coronel | Product Manager |
 | Ava Li| Full Stack Developer |
 | Sarah Williams | Software Developer |
 | Sagun Threshta| Software Developer |
