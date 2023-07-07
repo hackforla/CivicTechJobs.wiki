@@ -1,7 +1,6 @@
-# PLEASE READ: This wiki is no longer used or updated. All files have been migrated over to our [GitHub Pages site](https://hackforla.github.io/CivicTechJobs/)! PLEASE REFER TO OUR GITHUB PAGES SITE FOR THE NEWEST INFORMATION. IF YOU NEED TO UPDATE THE WIKI, LOOK FOR THE FILE IN OUR [MKDOCS REPO](https://github.com/hackforla/CivicTechJobs/tree/main/mkdocs/docs).
+# PLEASE READ: This wiki is no longer used or updated. All files have been migrated over to our [MKDocs project documentation](https://hackforla.github.io/CivicTechJobs/)! If you need to update the wiki, look for the files in the [docs](https://github.com/hackforla/CivicTechJobs/tree/main/mkdocs/docs) folder of this CivicTechJobs repo.
 
 ---
-
 
 # Welcome to the Civictechjobs.org Wiki!
 
