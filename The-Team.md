@@ -14,7 +14,6 @@
 | Bitian Zhang | Fullstack Developer |
 | Matt Pereira | Fullstack Developer |
 | Will Gillis | Fullstack Developer |
-| Sarah Sanger | Developer |
 | Benny Van | Developer |
 
 
