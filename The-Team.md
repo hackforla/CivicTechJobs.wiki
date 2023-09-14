@@ -15,5 +15,6 @@
 | Matt Pereira | Fullstack Developer |
 | Will Gillis | Fullstack Developer |
 | Benny Van | Developer |
+| Alex Law | Developer |
 
 
