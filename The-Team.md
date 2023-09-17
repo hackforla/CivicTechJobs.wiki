@@ -11,8 +11,8 @@
 | Jenn Wu | UX Researcher Lead |
 | Leah Ellis | UX Researcher |
 | Nga Do | UX Researcher |
-| Bitian Zhang | Fullstack Developer |
-| Matt Pereira | Fullstack Developer |
+| Bitian Zhang | Fullstack Developer - Co-lead|
+| Matt Pereira | Fullstack Developer - Co-lead |
 | Will Gillis | Fullstack Developer |
 | Benny Van | Developer |
 | Alex Law | Developer |
