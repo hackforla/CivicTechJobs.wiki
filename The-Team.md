@@ -13,7 +13,6 @@
 | Nga Do | UX Researcher |
 | Bitian Zhang | Fullstack Developer - Co-lead|
 | Matt Pereira | Fullstack Developer - Co-lead |
-| Will Gillis | Fullstack Developer |
 | Benny Van | Developer |
 | Alex Law | Developer |
 
