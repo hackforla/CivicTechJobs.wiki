@@ -1,8 +1,7 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Sabrina Heasley | Product Manager | 
-| Salima Yacoubi Soussane | Product Manager |
+| Kanika Chotani | Product Manager |
 | Karen Coronel | Senior Product Manager |
 | Jen Chung | UX/UI Designer Lead |
 | Tin Wei Chung | UX/UI Designer |
@@ -14,6 +13,6 @@
 | Bitian Zhang | Fullstack Developer - Co-lead|
 | Matt Pereira | Fullstack Developer - Co-lead |
 | Benny Van | Developer |
-| Alex Law | Developer |
+
 
 
