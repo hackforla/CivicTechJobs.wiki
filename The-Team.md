@@ -11,7 +11,7 @@
 | Leah Ellis | UX Researcher |
 | Nga Do | UX Researcher |
 | Bitian Zhang | Fullstack Developer - Co-lead|
-| Matt Pereira | Fullstack Developer - Co-lead |
+| Jimmy Juarez | Developer - Co-lead |
 | Benny Van | Developer |
 
 
