@@ -3,15 +3,14 @@
 |------------------|-------------------------------------|
 | Kanika Chotani | Product Manager |
 | Karen Coronel | Senior Product Manager |
-| Jen Chung | UX/UI Designer Lead |
-| Tin Wei Chung | UX/UI Designer |
-| Lu Feng | UX/UI Designer |
-| Gabriel Vicencio | UX/UI Designer |
-| Jenn Wu | UX Researcher Lead |
+| Lu Feng | UX/UI Designer Lead|
+| Armon Brown | UX/UI Designer |
+| Carmen Mak | UX/UI Designer |
+| TBD | UX Researcher Lead |
+| Melinda Sukosd | UX Researcher| 
 | Leah Ellis | UX Researcher |
-| Nga Do | UX Researcher |
-| Bitian Zhang | Fullstack Developer - Co-lead|
-| Jimmy Juarez | Developer - Co-lead |
+| Jimmy Juarez | Developer - Lead |
+| Bitian Zhang | Fullstack Developer |
 | Benny Van | Developer |
 
 
