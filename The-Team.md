@@ -6,6 +6,7 @@
 | Lu Feng | UX/UI Designer Lead|
 | Armon Brown | UX/UI Designer |
 | Carmen Mak | UX/UI Designer |
+| Brenda Njemanze | UX/UI Designer |
 | TBD | UX Researcher Lead |
 | Melinda Sukosd | UX Researcher| 
 | Leah Ellis | UX Researcher |
