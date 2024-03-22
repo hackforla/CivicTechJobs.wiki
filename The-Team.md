@@ -7,7 +7,7 @@
 | Armon Brown | UX/UI Designer |
 | Carmen Mak | UX/UI Designer |
 | Brenda Njemanze | UX/UI Designer |
-| Snigdha Behara | UX Researcher Lead |
+| Manju Chawla | UX Researcher|
 | Leah Ellis | UX Researcher |
 | Jimmy Juarez | Developer - Lead |
 | Bitian Zhang | Fullstack Developer |
