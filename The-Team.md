@@ -13,7 +13,7 @@
 | Rishi Raghu | UX Researcher |
 | Jimmy Juarez | Developer - Lead |
 | Bitian Zhang | Fullstack Developer |
-| Benny Van | Developer |
+| Anahis Valenzuela | Developer - Frontend |
 
 
 
