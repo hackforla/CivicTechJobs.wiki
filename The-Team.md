@@ -15,6 +15,8 @@
 | Anahis Valenzuela | Developer - Frontend |
 | Terence Lo | Developer - Backend |
 | Roja Pinnamraju | Developer - Frontend |
+| Kevin Yu | Developer |
+
 
 
 
