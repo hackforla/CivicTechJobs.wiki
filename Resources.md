@@ -18,3 +18,4 @@ More resources to be added as project progresses:
 4. [GitHub Architecture](https://github.com/hackforla/CivicTechJobs/wiki/GitHub-Architecture)<br>
 5. [Installation Instructions](https://github.com/hackforla/CivicTechJobs/wiki/Installation-Instructions)<br>
 6. [Development Culture](https://github.com/hackforla/CivicTechJobs/wiki/Development-Culture)<br>
+7. [E2E flow from Dev perspective](https://drive.google.com/file/d/1Sr2okDQsrcyWy2a4FOxzMIxKpWpDzhd2/view?usp=drive_link)
