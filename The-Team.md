@@ -1,21 +1,18 @@
 
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Kanika Chotani | Product Manager |
 | Karen Coronel | Senior Product Manager |
 | Nooria Ali | Project Manager |
+| Janis Mollineau | Product Manager |
 | Lu Feng | UX/UI Designer Lead |
-| Carmen Mak | UX/UI Designer |
 | Xiaotian Vivian Li | UX Researcher Lead |
-| Manju Chawla | UX Researcher |
 | Rishi Raghu | UX Researcher |
-| Jimmy Juarez | Developer - Lead |
+| Jialing Wang | UX Researcher |
 | Bitian Zhang | Fullstack Developer |
 | Terence Lo | Developer - Backend |
 | Roja Pinnamraju | Developer - Frontend |
-| Kevin Yu | Developer |
 | Ida Valenzuela | Developer |
-
+| Ryan Sakuma | Developer |
 
 
 
