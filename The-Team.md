@@ -8,8 +8,8 @@
 | Rishi Raghu | UX/UI Designer |
 | Xiaotian Vivian Li | UX Research Team Lead |
 | Jialing Wang | UX Researcher |
+| Terence Lo | Development Team Lead |
 | Bitian Zhang | Fullstack Developer |
-| Terence Lo | Backend Developer |
 | Roja Pinnamraju | Frontend Developer |
 | Ryan Sakuma | Developer |
 
