@@ -9,7 +9,6 @@
 | Jialing Wang | UX Researcher |
 | Terence Lo | Development Team Lead |
 | Bitian Zhang | Fullstack Developer |
-| Roja Pinnamraju | Frontend Developer |
 | Ryan Sakuma | Developer |
 | Benny Van | Developer |
 
