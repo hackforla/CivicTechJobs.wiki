@@ -12,6 +12,7 @@
 | Bitian Zhang | Fullstack Developer |
 | Ryan Sakuma | Developer |
 | Benny Van | Developer |
+| Gowthami Cherukuri | Developer |
 
 
 
